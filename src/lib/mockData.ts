@@ -28,6 +28,7 @@ export const mockFindings = [
   { id: "6", title: "Weak TLS Configuration", asset: "api.acmecorp.com", severity: "medium" as const, category: "SSL/TLS", discovered: "2026-03-06", status: "resolved" },
   { id: "7", title: "Directory Listing Enabled", asset: "dev.acmecorp.com", severity: "high" as const, category: "Exposure", discovered: "2026-03-07", status: "open" },
   { id: "8", title: "CORS Misconfiguration", asset: "api.acmecorp.com", severity: "medium" as const, category: "Headers", discovered: "2026-03-05", status: "open" },
+  { id: "9", title: "Informational: Server Version Disclosed", asset: "mail.acmecorp.com", severity: "low" as const, category: "Headers", discovered: "2026-03-04", status: "open" },
 ];
 
 export const mockAlerts = [
