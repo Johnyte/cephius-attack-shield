@@ -30,7 +30,9 @@ const mainItems = [
   { title: "Dashboard", url: "/", icon: LayoutDashboard },
   { title: "Domains", url: "/domains", icon: Globe },
   { title: "Assets", url: "/assets", icon: Server },
+  { title: "Scans", url: "/scans", icon: Radar },
   { title: "Findings", url: "/findings", icon: ShieldAlert },
+  { title: "Vulnerabilities", url: "/vulnerabilities", icon: Bug },
   { title: "Alerts", url: "/alerts", icon: Bell },
   { title: "Reports", url: "/reports", icon: FileText },
 ];

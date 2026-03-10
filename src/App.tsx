@@ -29,7 +29,9 @@ const App = () => (
               <Route path="/" element={<Dashboard />} />
               <Route path="/domains" element={<Domains />} />
               <Route path="/assets" element={<Assets />} />
+              <Route path="/scans" element={<Scans />} />
               <Route path="/findings" element={<Findings />} />
+              <Route path="/vulnerabilities" element={<Vulnerabilities />} />
               <Route path="/alerts" element={<Alerts />} />
               <Route path="/reports" element={<Reports />} />
               <Route path="/settings" element={<SettingsPage />} />
