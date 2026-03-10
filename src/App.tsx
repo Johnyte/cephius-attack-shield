@@ -10,6 +10,8 @@ import Assets from "./pages/Assets";
 import Findings from "./pages/Findings";
 import Alerts from "./pages/Alerts";
 import Reports from "./pages/Reports";
+import Scans from "./pages/Scans";
+import Vulnerabilities from "./pages/Vulnerabilities";
 import SettingsPage from "./pages/Settings";
 import NotFound from "./pages/NotFound";
 
@@ -27,7 +29,9 @@ const App = () => (
               <Route path="/" element={<Dashboard />} />
               <Route path="/domains" element={<Domains />} />
               <Route path="/assets" element={<Assets />} />
+              <Route path="/scans" element={<Scans />} />
               <Route path="/findings" element={<Findings />} />
+              <Route path="/vulnerabilities" element={<Vulnerabilities />} />
               <Route path="/alerts" element={<Alerts />} />
               <Route path="/reports" element={<Reports />} />
               <Route path="/settings" element={<SettingsPage />} />
