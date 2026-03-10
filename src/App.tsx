@@ -10,6 +10,8 @@ import Assets from "./pages/Assets";
 import Findings from "./pages/Findings";
 import Alerts from "./pages/Alerts";
 import Reports from "./pages/Reports";
+import Scans from "./pages/Scans";
+import Vulnerabilities from "./pages/Vulnerabilities";
 import SettingsPage from "./pages/Settings";
 import NotFound from "./pages/NotFound";
 
